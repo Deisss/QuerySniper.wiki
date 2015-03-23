@@ -48,3 +48,14 @@ This list is different as the system only select key relationship for the previo
 Continue by selecting in this step _project\_has\_users_ and create another step, selecting the table _projects_ like this picture suggest:
 
 ![The query](http://www.kirikoo.net/images/14Anonyme-20150323-181539.png)
+
+Hit the create button at the bottom, and tadaaaa!
+
+![The results](http://www.kirikoo.net/images/14Anonyme-20150323-181554.png)
+
+You can see here, for the _user.id = 10_ initial restriction, the system could find 4 projects in relation with this user, and everytime the user has the role _user_.
+
+
+## Change
+
+Now you got the result page, try double click on one rounded square. Yup, you can edit the entry if you need!
