@@ -2,7 +2,7 @@ Here is a basic example, described step by step.
 
 ## Knowing what you want
 
-Before anything, you need to ask yourself what you want. As we take the front page example:
+Before anything, you need to ask yourself what you want. As we take the front page example:  
 "Whe want to know all projects related to given user id"
 
 We take this database schema as base (you can find it in example folder, it's a MySQL Workbench file, but you have _*model.sql_ and _*data.sql_ if you want to import them directly:
@@ -22,8 +22,8 @@ Clicking the **let's get started** will do the same as clicking on **Create Visu
 
 Now you've arrived on visual creation page, let's explain a little bit:
 
-- You need to create the sequence of SELECT which will run one after the other, to complete the full request.
-- In this example, you need to start from users, and go to project_has_users for finally arriving on project.
+  * You need to create the sequence of SELECT which will run one after the other, to complete the full request.
+  * In this example, you need to start from users, and go to project_has_users for finally arriving on project.
 
 Let's push the big "+" button on the left, you should see this:
 
