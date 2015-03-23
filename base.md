@@ -35,13 +35,13 @@ Let's say at this point you get lost, you don't know what would be the next tabl
 
 You have two way of achieving a help here: first of all, select a table, if something appears in the query field below, something like that:
 
-http://www.kirikoo.net/images/14Anonyme-20150323-204941.png
+![Query Sniper Auto complete](http://www.kirikoo.net/images/14Anonyme-20150323-204941.png)
 
 It means the system could find a foreign key linking this table with previous one (user here). Here you can see it automatically set __user_id IN {{__parent__.id}}__ The {{ and }} are delimiters to indicate something to replace, while __parent__ means "get the result in parent, and id "get the id in this parent'. You could of course set for example {{__parent__.__parent__.user_id}} if you want to get previous previous result.
 
 The second way, can be a much better help, is by clicking the help button:
 
-http://www.kirikoo.net/images/14Anonyme-20150323-205212.png
+![Query Sniper Helper Button](http://www.kirikoo.net/images/14Anonyme-20150323-205212.png)
 
-This list is different as the system only select "knows" key relationship for the previous table "user". You can then, select the good one in the list.
+This list is different as the system only select key relationship for the previous table _user_. You can then, select the good one in the list.
 
