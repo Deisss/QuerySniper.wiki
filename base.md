@@ -59,3 +59,5 @@ You can see here, for the _user.id = 10_ initial restriction, the system could f
 ## Change
 
 Now you got the result page, try double click on one rounded square. Yup, you can edit the entry if you need!
+
+Note that, in edit/delete mode, the system will try, but cannot guarantee the success (in this case you may have a SQL error message appearing).
