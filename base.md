@@ -37,7 +37,7 @@ You have two way of achieving a help here: first of all, select a table, if some
 
 ![Query Sniper Auto complete](http://www.kirikoo.net/images/14Anonyme-20150323-204941.png)
 
-It means the system could find a foreign key linking this table with previous one (user here). Here you can see it automatically set __user_id IN {{\_\_parent\_\_.id}}__ The {{ and }} are delimiters to indicate something to replace, while __parent__ means "get the result in parent, and id "get the id in this parent'. You could of course set for example __{{\_\_parent__.\_\_parent\_\_.user_id}}__ if you want to get previous previous result.
+It means the system could find a foreign key linking this table with previous one (user here). Here you can see it automatically set _user\_id IN {{\_\_parent\_\_.id}}_ The {{ and }} are delimiters to indicate something to replace, while __parent__ means "get the result in parent, and id "get the id in this parent'. You could of course set for example _{{\_\_parent\_\_.\_\_parent\_\_.user_id}}_ if you want to get previous previous result.
 
 The second way, can be a much better help, is by clicking the help button:
 
@@ -45,3 +45,6 @@ The second way, can be a much better help, is by clicking the help button:
 
 This list is different as the system only select key relationship for the previous table _user_. You can then, select the good one in the list.
 
+Continue by selecting in this step _project\_has\_users_ and create another step, selecting the table _projects_ like this picture suggest:
+
+![The query](http://www.kirikoo.net/images/14Anonyme-20150323-181539.png)
